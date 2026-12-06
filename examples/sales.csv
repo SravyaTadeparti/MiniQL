@@ -1,0 +1,13 @@
+id,region,product,quantity,price,discount
+1,North,Widget,4,19.99,0.10
+2,South,Gadget,10,4.50,
+3,North,Gizmo,1,99.00,0.05
+4,East,Widget,7,19.99,
+5,West,Gadget,3,4.50,0.20
+6,South,Widget,12,18.50,0.10
+7,East,Gizmo,2,95.00,
+8,North,Gadget,6,4.75,
+9,West,Widget,5,19.99,0.05
+10,South,Gizmo,1,99.00,
+11,East,Gadget,20,4.25,0.15
+12,West,Gizmo,2,97.50,

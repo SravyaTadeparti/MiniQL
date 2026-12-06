@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# generated benchmark data (~40 MB); recreate with: python bench/benchmark.py
+bench/data/

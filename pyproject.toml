@@ -1,0 +1,23 @@
+[project]
+name = "miniql"
+version = "0.1.0"
+description = "A small SQL query engine over CSV files, written from scratch in plain Python"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+miniql = "miniql.__main__:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["miniql"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
